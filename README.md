@@ -10,6 +10,8 @@ RiskLab implements the research core rather than wrapping a backtesting service.
 
 > **Evidence boundary:** the included experiment uses synthetic data with known regimes. It measures algorithmic behavior under controlled stress; it is not historical performance, an investment recommendation, or evidence of live-trading profitability.
 
+> **See it run live:** your browser draws the six methods' real wealth paths from this repository's retained experiment, in 2D and as walls in 3D. [Open the live proof](https://krishna-v-gowda.github.io/systems/risklab.html). Part of [Krishna V. Gowda's portfolio](https://krishna-v-gowda.github.io/).
+
 ## What is technically interesting
 
 - **Estimation risk:** empirical covariance is compared with an independently implemented Oracle Approximating Shrinkage estimator.
